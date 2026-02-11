@@ -1,0 +1,75 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\private\\code-dotnet\\ImportExportExcel\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C67A411C-22D2-4E3C-94E1-AB9E9BD6AD89}|ExcelBackgroundWorkerService\\ExcelBackgroundWorkerService.csproj|d:\\private\\code-dotnet\\importexportexcel\\excelbackgroundworkerservice\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C67A411C-22D2-4E3C-94E1-AB9E9BD6AD89}|ExcelBackgroundWorkerService\\ExcelBackgroundWorkerService.csproj|solutionrelative:excelbackgroundworkerservice\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C67A411C-22D2-4E3C-94E1-AB9E9BD6AD89}|ExcelBackgroundWorkerService\\ExcelBackgroundWorkerService.csproj|d:\\private\\code-dotnet\\importexportexcel\\excelbackgroundworkerservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C67A411C-22D2-4E3C-94E1-AB9E9BD6AD89}|ExcelBackgroundWorkerService\\ExcelBackgroundWorkerService.csproj|solutionrelative:excelbackgroundworkerservice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09A24A8D-E4C3-4C63-A8FD-79C2D92F3F67}|ImportExportExcel\\ImportExportExcel.csproj|d:\\private\\code-dotnet\\importexportexcel\\importexportexcel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09A24A8D-E4C3-4C63-A8FD-79C2D92F3F67}|ImportExportExcel\\ImportExportExcel.csproj|solutionrelative:importexportexcel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "D:\\private\\code-dotnet\\ImportExportExcel\\ExcelBackgroundWorkerService\\Worker.cs",
+              "RelativeDocumentMoniker": "ExcelBackgroundWorkerService\\Worker.cs",
+              "ToolTip": "D:\\private\\code-dotnet\\ImportExportExcel\\ExcelBackgroundWorkerService\\Worker.cs",
+              "RelativeToolTip": "ExcelBackgroundWorkerService\\Worker.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T02:24:21.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\private\\code-dotnet\\ImportExportExcel\\ExcelBackgroundWorkerService\\Program.cs",
+              "RelativeDocumentMoniker": "ExcelBackgroundWorkerService\\Program.cs",
+              "ToolTip": "D:\\private\\code-dotnet\\ImportExportExcel\\ExcelBackgroundWorkerService\\Program.cs",
+              "RelativeToolTip": "ExcelBackgroundWorkerService\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T02:24:19.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\private\\code-dotnet\\ImportExportExcel\\ImportExportExcel\\Program.cs",
+              "RelativeDocumentMoniker": "ImportExportExcel\\Program.cs",
+              "ToolTip": "D:\\private\\code-dotnet\\ImportExportExcel\\ImportExportExcel\\Program.cs",
+              "RelativeToolTip": "ImportExportExcel\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T02:11:59.836Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
